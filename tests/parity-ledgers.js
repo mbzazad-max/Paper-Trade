@@ -67,7 +67,9 @@ for (const sym of cz.coins) {
     mine.unrealized = 0; mine.open = null;
   }
   assert.equal(mine.closed, lv.closed, sym + ' closed'); assert.equal(mine.wins, lv.wins, sym + ' wins');
-  assert.equal(r4(mine.realized), lv.realised, sym + ' realised'); assert.equal(r4(mine.unrealized), lv.unrealised, sym + ' open');
+  // stratlab.js rounds each trade to 6 significant figures, then the sum: do the same (the raw sum can differ in the last digit)
+  assert.equal(r4(mine.trades.reduce((a, t) => a + r4(t.usd), 0)), lv.realised, sym + ' realised');
+  assert(Math.abs(mine.realized - lv.realised) < 0.01, sym + ' realised (raw): ' + mine.realized + ' vs ' + lv.realised); assert.equal(r4(mine.unrealized), lv.unrealised, sym + ' open');
   const all = mine.trades.map((t) => ({ side: t.side, entry_t: t.entry_t, exit_t: t.exit_t, usd: r4(t.usd) })).concat(mine.open ? [{ side: mine.open.side, entry_t: mine.open.entry_t, exit_t: null, usd: r4(mine.open.unrealized) }] : []);
   assert.deepEqual(all.slice(-lv.trades.length), lv.trades.map((t) => ({ side: t.side, entry_t: t.entry_t, exit_t: t.exit_t, usd: t.usd })), sym + ' trades');
   s083n.push(lv.closed);
