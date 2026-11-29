@@ -11,11 +11,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": 0,
-      "last_hour": 1795971600,
+      "last_hour": 1795975200,
       "manualBlock": false,
       "last_close": 1795968000,
-      "price": 1657.96,
-      "updated": 1795975200
+      "price": 1672.03,
+      "updated": 1795978800
     },
     "SOL": {
       "cash": 2000,
@@ -25,11 +25,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": 0,
-      "last_hour": 1795971600,
+      "last_hour": 1795975200,
       "manualBlock": false,
       "last_close": 1795968000,
-      "price": 72.04,
-      "updated": 1795975200
+      "price": 72.58,
+      "updated": 1795978800
     },
     "ENA": {
       "cash": 2000,
@@ -39,11 +39,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": 0,
-      "last_hour": 1795971600,
+      "last_hour": 1795975200,
       "manualBlock": false,
       "last_close": 1795968000,
-      "price": 0.1012,
-      "updated": 1795975200
+      "price": 0.1018,
+      "updated": 1795978800
     },
     "DOGE": {
       "cash": 2000,
@@ -53,11 +53,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": 0,
-      "last_hour": 1795971600,
+      "last_hour": 1795975200,
       "manualBlock": false,
       "last_close": 1795968000,
-      "price": 0.05784,
-      "updated": 1795975200
+      "price": 0.05828,
+      "updated": 1795978800
     },
     "ZEC": {
       "cash": 2000,
@@ -67,11 +67,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": 0,
-      "last_hour": 1795971600,
+      "last_hour": 1795975200,
       "manualBlock": false,
       "last_close": 1795968000,
-      "price": 748.38,
-      "updated": 1795975200
+      "price": 751.92,
+      "updated": 1795978800
     }
   }
 }
