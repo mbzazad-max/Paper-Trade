@@ -57,7 +57,15 @@ const lab = JSON.parse(fs.readFileSync(path.join(tmp, 'public/stratlab.json'), '
 const cand = (sym) => { const ls = fs.readFileSync(path.join(MD, 'data/binance', sym + 'USDT_4H.csv'), 'utf8').trim().split('\n').slice(1), B = { t: [], c: [], v: [] }; for (const x of ls) { const p = x.split(','); B.t.push(+p[0]); B.c.push(+p[4]); B.v.push(+p[5]); } return B; };
 const r4 = (v) => Number(v.toPrecision(6));
 for (const sym of cz.coins) {
-  const B = cand(sym), mine = L.runS083(sym, B, signal(B, cz.params).sig, { size: cz.size, fee: cz.fee, join: true }, cz.start, []), lv = lab.coins[sym].live;
+  const B = cand(sym), sg = signal(B, cz.params).sig, mine = L.runS083(sym, B, sg, { size: cz.size, fee: cz.fee, join: true }, cz.start, []), lv = lab.coins[sym].live;
+  // When the newest candle's own signal opens a new position, the ledger opens it at that close at once, but stratlab.js
+  // only lists a trade once a candle exists after its entry. Check that brand-new trade exactly, then compare without it.
+  const n = B.t.length, last = B.t[n - 1] + H4;
+  if (mine.open && mine.open.entry_t === last && n > 1 && sg[n - 1] && sg[n - 1] !== sg[n - 2] && last >= cz.start) {
+    assert.equal(mine.open.side, sg[n - 1], sym + ' new trade side'); assert.equal(mine.open.entry, B.c[n - 1], sym + ' new trade entry');
+    near(mine.open.unrealized, -cz.size * cz.fee / 100, sym + ' new trade = entry fee only');
+    mine.unrealized = 0; mine.open = null;
+  }
   assert.equal(mine.closed, lv.closed, sym + ' closed'); assert.equal(mine.wins, lv.wins, sym + ' wins');
   assert.equal(r4(mine.realized), lv.realised, sym + ' realised'); assert.equal(r4(mine.unrealized), lv.unrealised, sym + ' open');
   const all = mine.trades.map((t) => ({ side: t.side, entry_t: t.entry_t, exit_t: t.exit_t, usd: r4(t.usd) })).concat(mine.open ? [{ side: mine.open.side, entry_t: mine.open.entry_t, exit_t: null, usd: r4(mine.open.unrealized) }] : []);
