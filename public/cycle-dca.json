@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 00:15",
+ "generated": "2026-11-30 01:21",
  "start": 1795910400,
  "started": true,
  "journal_count": 0,
@@ -26,8 +26,8 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 60459.82,
-   "last_close": 1795968000,
+   "price": 60013.02,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
@@ -52,7 +52,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": null,
-     "level": 60385.965,
+     "level": 60188.594,
      "moved": 92,
      "n": 26
     },
@@ -68,7 +68,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": null,
-     "level": 60385.965,
+     "level": 60188.594,
      "moved": 76,
      "n": 88
     },
@@ -84,7 +84,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 64441.391,
+     "level": 63679.078,
      "moved": 92,
      "n": 64
     }
@@ -100,8 +100,8 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 1668.88,
-   "last_close": 1795968000,
+   "price": 1656.21,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
@@ -126,7 +126,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": null,
-     "level": 1687.351,
+     "level": 1677.24,
      "moved": 89,
      "n": 18
     },
@@ -142,7 +142,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": null,
-     "level": 1687.351,
+     "level": 1677.24,
      "moved": 83,
      "n": 82
     },
@@ -158,7 +158,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 1804.7615,
+     "level": 1780.81,
      "moved": 90,
      "n": 63
     }
@@ -174,8 +174,8 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 72.27,
-   "last_close": 1795968000,
+   "price": 71.39,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
@@ -200,7 +200,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": "2026-11-23",
-     "level": 70.848,
+     "level": 70.672,
      "moved": 100,
      "n": 16
     },
@@ -216,7 +216,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": "2026-11-23",
-     "level": 70.848,
+     "level": 70.672,
      "moved": 94,
      "n": 52
     },
@@ -232,7 +232,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 74.261,
+     "level": 73.4935,
      "moved": 100,
      "n": 38
     }
@@ -248,8 +248,8 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 558.22,
-   "last_close": 1795968000,
+   "price": 555.1,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
@@ -260,7 +260,7 @@
     "v": 540.84
    },
    "expired": false,
-   "status": "No early signs: BNB still falling",
+   "status": "Early warning: BNB turning up (bounce possible; many of these fail)",
    "signs": [
     {
      "id": "div",
@@ -274,7 +274,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": null,
-     "level": 554.979,
+     "level": 552.464,
      "moved": 95,
      "n": 20
     },
@@ -289,8 +289,8 @@
     {
      "id": "d10",
      "label": "Daily close above the 10D",
-     "fired": null,
-     "level": 554.979,
+     "fired": "2026-11-29",
+     "level": 552.464,
      "moved": 82,
      "n": 62
     },
@@ -306,12 +306,12 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 591.9475,
+     "level": 585.1305,
      "moved": 88,
      "n": 50
     }
    ],
-   "fired": 0,
+   "fired": 1,
    "low_buys": [],
    "episode": "BNB|2026-11-20"
   },
@@ -322,8 +322,8 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 0.9485,
-   "last_close": 1795968000,
+   "price": 0.9395,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
@@ -348,7 +348,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": "2026-11-26",
-     "level": 0.93686,
+     "level": 0.93477,
      "moved": 100,
      "n": 35
     },
@@ -364,7 +364,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": "2026-11-26",
-     "level": 0.93686,
+     "level": 0.93477,
      "moved": 93,
      "n": 101
     },
@@ -380,7 +380,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 0.9712,
+     "level": 0.96323,
      "moved": 95,
      "n": 80
     }
@@ -396,8 +396,8 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 0.05806,
-   "last_close": 1795968000,
+   "price": 0.0575,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
@@ -422,7 +422,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": "2026-11-27",
-     "level": 0.056206,
+     "level": 0.056133,
      "moved": 95,
      "n": 22
     },
@@ -438,7 +438,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": "2026-11-27",
-     "level": 0.056206,
+     "level": 0.056133,
      "moved": 88,
      "n": 69
     },
@@ -454,7 +454,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 0.059691,
+     "level": 0.0590625,
      "moved": 96,
      "n": 45
     }
@@ -470,8 +470,8 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 9.28,
-   "last_close": 1795968000,
+   "price": 9.156,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
@@ -496,7 +496,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": null,
-     "level": 8.9606,
+     "level": 8.9757,
      "moved": 100,
      "n": 18
     },
@@ -512,7 +512,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": "2026-11-23",
-     "level": 8.9606,
+     "level": 8.9757,
      "moved": 94,
      "n": 66
     },
@@ -528,7 +528,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 9.32485,
+     "level": 9.2495,
      "moved": 98,
      "n": 53
     }
@@ -544,24 +544,24 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 0.1237,
-   "last_close": 1795968000,
+   "price": 0.1221,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
    "buys": 0,
    "sells": 0,
    "low": {
-    "day": "2026-11-28",
-    "v": 0.1236
+    "day": "2026-11-29",
+    "v": 0.1221
    },
    "expired": false,
-   "status": "Setup: new low on stronger RSI; a close above the 10D ($0.1277) would trigger",
+   "status": "Setup: new low on stronger RSI; a close above the 10D ($0.1267) would trigger",
    "signs": [
     {
      "id": "div",
      "label": "RSI divergence at the low (setup)",
-     "fired": "2026-11-28",
+     "fired": "2026-11-29",
      "level": null,
      "moved": 76,
      "n": 58
@@ -570,7 +570,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": null,
-     "level": 0.12772,
+     "level": 0.12665,
      "moved": 94,
      "n": 17
     },
@@ -578,7 +578,7 @@
      "id": "rev",
      "label": "Key reversal: close above the low day's high",
      "fired": null,
-     "level": 0.1276,
+     "level": 0.1247,
      "moved": 90,
      "n": 88
     },
@@ -586,7 +586,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": null,
-     "level": 0.12772,
+     "level": 0.12665,
      "moved": 89,
      "n": 83
     },
@@ -602,14 +602,14 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 0.13527,
+     "level": 0.133995,
      "moved": 96,
      "n": 53
     }
    ],
    "fired": 1,
    "low_buys": [],
-   "episode": "XLM|2026-11-28"
+   "episode": "XLM|2026-11-29"
   },
   {
    "sym": "ARB",
@@ -618,16 +618,16 @@
    "qty": 0,
    "avg": null,
    "cost": 0,
-   "price": 0.1118,
-   "last_close": 1795968000,
+   "price": 0.1102,
+   "last_close": 1795982400,
    "value": 0,
    "unrealized": 0,
    "realized": 0,
    "buys": 0,
    "sells": 0,
    "low": {
-    "day": "2026-11-24",
-    "v": 0.1104
+    "day": "2026-11-29",
+    "v": 0.1102
    },
    "expired": false,
    "status": "No early signs: ARB still falling",
@@ -644,7 +644,7 @@
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
      "fired": null,
-     "level": 0.11409,
+     "level": 0.11288,
      "moved": 91,
      "n": 11
     },
@@ -652,7 +652,7 @@
      "id": "rev",
      "label": "Key reversal: close above the low day's high",
      "fired": null,
-     "level": 0.118,
+     "level": 0.1135,
      "moved": 83,
      "n": 35
     },
@@ -660,7 +660,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": null,
-     "level": 0.11409,
+     "level": 0.11288,
      "moved": 89,
      "n": 35
     },
@@ -668,7 +668,7 @@
      "id": "swing",
      "label": "Swing break: close above the 7-day high before it",
      "fired": null,
-     "level": 0.1336,
+     "level": 0.1152,
      "moved": 100,
      "n": 15
     },
@@ -676,14 +676,14 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 0.128975,
+     "level": 0.12574,
      "moved": 88,
      "n": 25
     }
    ],
    "fired": 0,
    "low_buys": [],
-   "episode": "ARB|2026-11-24"
+   "episode": "ARB|2026-11-29"
   },
   {
    "sym": "GOLD",
