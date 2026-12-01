@@ -1,6 +1,14 @@
 {
  "about": "Cycle DCA buy emails (build/cycle-dca-alerts.js): buy ids already emailed.",
- "sent": [],
- "log": [],
+ "sent": [
+  "ARB|2026-11-29|1"
+ ],
+ "log": [
+  {
+   "id": "ARB|2026-11-29|1",
+   "at": "2026-12-01T01:49",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/2"
+  }
+ ],
  "seeded": "2026-11-28T09:35"
 }

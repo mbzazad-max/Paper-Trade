@@ -2,5 +2,20 @@
  "version": 1,
  "about": "Cycle DCA buys (build/cycle-dca.js), append-only. start = first day whose signs count.",
  "start": 1795910400,
- "buys": []
+ "buys": [
+  {
+   "id": "ARB|2026-11-29|1",
+   "sym": "ARB",
+   "low": "2026-11-29",
+   "n": 1,
+   "day": "2026-11-30",
+   "signs": [
+    "rev",
+    "d10"
+   ],
+   "px": 0.1151,
+   "size": 5000,
+   "at": 1796089732
+  }
+ ]
 }
