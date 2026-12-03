@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 00:00",
+ "generated": "2026-12-03 00:19",
  "start": 1795910400,
  "started": true,
  "journal_count": 0,
@@ -13,11 +13,11 @@
   "d20",
   "swing"
  ],
- "cash": 95000,
- "value": 5151.23,
- "equity": 100151.23,
- "pnl": 151.23,
- "return_pct": 0.15,
+ "cash": 85000,
+ "value": 15141.23,
+ "equity": 100141.23,
+ "pnl": 141.23,
+ "return_pct": 0.14,
  "coins": [
   {
    "sym": "BTC",
@@ -696,15 +696,15 @@
    "sym": "GOLD",
    "market": "Gold (TVC:GOLD)",
    "tf": "1D",
-   "qty": 0,
-   "avg": null,
-   "cost": 0,
-   "price": 3606.72,
-   "last_close": 1796083200,
-   "value": 0,
-   "unrealized": 0,
+   "qty": 1.3653808,
+   "avg": 3661.982,
+   "cost": 5000,
+   "price": 3658.32,
+   "last_close": 1796169600,
+   "value": 4995,
+   "unrealized": -5,
    "realized": 0,
-   "buys": 0,
+   "buys": 1,
    "sells": 0,
    "low": {
     "day": "2026-11-20",
@@ -734,8 +734,8 @@
     {
      "id": "d10",
      "label": "Daily close above the 10D",
-     "fired": null,
-     "level": 3639.77
+     "fired": "2026-12-02",
+     "level": 3620.71
     },
     {
      "id": "swing",
@@ -747,26 +747,33 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 3816.09
+     "level": 3802.53
     }
    ],
-   "fired": 1,
-   "low_buys": [],
+   "fired": 2,
+   "low_buys": [
+    {
+     "n": 1,
+     "day": "2026-12-02",
+     "px": 3658.32,
+     "skipped": null
+    }
+   ],
    "episode": "GOLD|2026-11-20"
   },
   {
    "sym": "SILVER",
    "market": "Silver (TVC:SILVER)",
    "tf": "1D",
-   "qty": 0,
-   "avg": null,
-   "cost": 0,
-   "price": 43.164,
-   "last_close": 1796083200,
-   "value": 0,
-   "unrealized": 0,
+   "qty": 112.2129,
+   "avg": 44.558158,
+   "cost": 5000,
+   "price": 44.5136,
+   "last_close": 1796169600,
+   "value": 4995,
+   "unrealized": -5,
    "realized": 0,
-   "buys": 0,
+   "buys": 1,
    "sells": 0,
    "low": {
     "day": "2026-11-24",
@@ -790,14 +797,14 @@
     {
      "id": "rev",
      "label": "Key reversal: close above the low day's high",
-     "fired": null,
+     "fired": "2026-12-02",
      "level": 44.02
     },
     {
      "id": "d10",
      "label": "Daily close above the 10D",
-     "fired": null,
-     "level": 43.18
+     "fired": "2026-12-02",
+     "level": 42.89
     },
     {
      "id": "swing",
@@ -809,15 +816,50 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 46.99
+     "level": 46.72
     }
    ],
-   "fired": 0,
-   "low_buys": [],
+   "fired": 2,
+   "low_buys": [
+    {
+     "n": 1,
+     "day": "2026-12-02",
+     "px": 44.5136,
+     "skipped": null
+    }
+   ],
    "episode": "SILVER|2026-11-24"
   }
  ],
  "trades": [
+  {
+   "kind": "buy",
+   "sym": "GOLD",
+   "n": 1,
+   "day": "2026-12-02",
+   "px": 3658.32,
+   "qty": 1.3653808,
+   "usd": 5000,
+   "low": "2026-11-20",
+   "signs": [
+    "rev",
+    "d10"
+   ]
+  },
+  {
+   "kind": "buy",
+   "sym": "SILVER",
+   "n": 1,
+   "day": "2026-12-02",
+   "px": 44.5136,
+   "qty": 112.2129,
+   "usd": 5000,
+   "low": "2026-11-24",
+   "signs": [
+    "rev",
+    "d10"
+   ]
+  },
   {
    "kind": "buy",
    "sym": "ARB",
