@@ -5,7 +5,8 @@
   "GOLD|2026-11-20|1",
   "SILVER|2026-11-24|1",
   "ARB|2026-11-29|2",
-  "SOL|2026-12-05|1"
+  "SOL|2026-12-05|1",
+  "XLM|2026-12-04|1"
  ],
  "log": [
   {
@@ -32,6 +33,11 @@
    "id": "SOL|2026-12-05|1",
    "at": "2026-12-07T01:19",
    "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/6"
+  },
+  {
+   "id": "XLM|2026-12-04|1",
+   "at": "2026-12-08T05:01",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/7"
   }
  ],
  "seeded": "2026-11-28T09:35"
