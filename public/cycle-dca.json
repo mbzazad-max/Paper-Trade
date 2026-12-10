@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 16:28",
+ "generated": "2026-12-10 00:19",
  "start": 1795910400,
  "started": true,
  "journal_count": 0,
@@ -14,10 +14,10 @@
   "swing"
  ],
  "cash": 70000,
- "value": 29120.68,
- "equity": 99120.68,
- "pnl": -879.32,
- "return_pct": -0.88,
+ "value": 29433.73,
+ "equity": 99433.73,
+ "pnl": -566.27,
+ "return_pct": -0.57,
  "coins": [
   {
    "sym": "BTC",
@@ -706,10 +706,10 @@
    "qty": 1.3653808,
    "avg": 3661.982,
    "cost": 5000,
-   "price": 3758.62,
-   "last_close": 1796688000,
-   "value": 5131.95,
-   "unrealized": 131.95,
+   "price": 3832.975,
+   "last_close": 1796774400,
+   "value": 5233.47,
+   "unrealized": 233.47,
    "realized": 0,
    "buys": 1,
    "sells": 0,
@@ -742,7 +742,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": "2026-12-02",
-     "level": 3675.17
+     "level": 3702.86
     },
     {
      "id": "swing",
@@ -754,7 +754,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": "2026-12-04",
-     "level": 3738
+     "level": 3728.05
     }
    ],
    "fired": 3,
@@ -775,10 +775,10 @@
    "qty": 112.2129,
    "avg": 44.558158,
    "cost": 5000,
-   "price": 45.0906,
-   "last_close": 1796688000,
-   "value": 5059.75,
-   "unrealized": 59.75,
+   "price": 46.9756,
+   "last_close": 1796774400,
+   "value": 5271.27,
+   "unrealized": 271.27,
    "realized": 0,
    "buys": 1,
    "sells": 0,
@@ -811,7 +811,7 @@
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": "2026-12-02",
-     "level": 43.92
+     "level": 44.53
     },
     {
      "id": "swing",
@@ -823,7 +823,7 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": "2026-12-04",
-     "level": 45.39
+     "level": 45.16
     }
    ],
    "fired": 3,
