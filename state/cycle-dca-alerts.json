@@ -6,7 +6,9 @@
   "SILVER|2026-11-24|1",
   "ARB|2026-11-29|2",
   "SOL|2026-12-05|1",
-  "XLM|2026-12-04|1"
+  "XLM|2026-12-04|1",
+  "BTC|2026-12-05|1",
+  "ETH|2026-12-05|1"
  ],
  "log": [
   {
@@ -38,6 +40,16 @@
    "id": "XLM|2026-12-04|1",
    "at": "2026-12-08T05:01",
    "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/7"
+  },
+  {
+   "id": "BTC|2026-12-05|1",
+   "at": "2026-12-13T01:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/8"
+  },
+  {
+   "id": "ETH|2026-12-05|1",
+   "at": "2026-12-13T01:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/9"
   }
  ],
  "seeded": "2026-11-28T09:35"
