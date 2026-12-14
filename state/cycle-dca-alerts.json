@@ -8,7 +8,9 @@
   "SOL|2026-12-05|1",
   "XLM|2026-12-04|1",
   "BTC|2026-12-05|1",
-  "ETH|2026-12-05|1"
+  "ETH|2026-12-05|1",
+  "BNB|2026-12-05|1",
+  "DOGE|2026-12-05|1"
  ],
  "log": [
   {
@@ -50,6 +52,16 @@
    "id": "ETH|2026-12-05|1",
    "at": "2026-12-13T01:10",
    "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/9"
+  },
+  {
+   "id": "BNB|2026-12-05|1",
+   "at": "2026-12-14T00:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/10"
+  },
+  {
+   "id": "DOGE|2026-12-05|1",
+   "at": "2026-12-14T00:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/11"
   }
  ],
  "seeded": "2026-11-28T09:35"
