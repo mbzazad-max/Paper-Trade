@@ -10,7 +10,8 @@
   "BTC|2026-12-05|1",
   "ETH|2026-12-05|1",
   "BNB|2026-12-05|1",
-  "DOGE|2026-12-05|1"
+  "DOGE|2026-12-05|1",
+  "ARB|2026-12-15|1"
  ],
  "log": [
   {
@@ -62,6 +63,11 @@
    "id": "DOGE|2026-12-05|1",
    "at": "2026-12-14T00:10",
    "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/11"
+  },
+  {
+   "id": "ARB|2026-12-15|1",
+   "at": "2026-12-17T00:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/12"
   }
  ],
  "seeded": "2026-11-28T09:35"
