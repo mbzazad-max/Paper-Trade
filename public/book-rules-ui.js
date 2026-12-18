@@ -13,7 +13,7 @@
   function render(d) {
     if (!d) return '<div class="card"><h2>06 · Book Rules</h2><p class="note">No build yet. The next GitHub build creates these accounts.</p></div>';
     var h = '<div class="card"><div class="row"><div class="grow"><h2 style="margin:0">06 · Book Rules · run by the rules, no buttons</h2>'
-      + '<p class="note">The three rules that passed the backtests of the five trading books (Murphy, Burniske, Brooks, Douglas, Abee): A · 200-day trend on BTC, ETH, SOL · B · first tap of a fresh daily support · C · 5% BTC slice next to the S&amp;P 500. Closed candles from Market-Data only.</p></div>'
+      + '<p class="note">The three rules that passed the backtests of the five trading books (Murphy, Burniske, Brooks, Douglas, Abee): A · 200-day trend on ' + esc((d.trend && d.trend.coins || ['BTC','ETH','SOL']).join(', ')) + ' · B · first tap of a fresh daily support · C · 5% BTC slice next to the S&amp;P 500. Closed candles from Market-Data only.</p></div>'
       + '<span class="pill acc">Paper only</span></div>';
     if (!d.started) return h + '<p>These accounts start empty at <b>' + esc(when(d.start)) + '</b> (your time). Nothing before then is counted.</p></div>';
     var T = d.trend, Z = d.zones, C = d.slice;

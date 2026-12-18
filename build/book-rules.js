@@ -2,7 +2,7 @@
    (Trading project notes: knowledge/claude/books/Book Investing Rules Backtest.md and Book Trigger at First-Tap Zones Backtest.md).
    No owner buttons: every buy and sell is made by the rules, on closed candles from Market-Data only.
 
-   A · 200-day trend (BTC, ETH, SOL; config trend.coins): hold the coin while its daily close is above its 200-day simple average,
+   A · 200-day trend (BTC, ETH, SOL, ADA, DOGE, SUI, FET, RAY; config trend.coins): hold the coin while its daily close is above its 200-day simple average,
        hold cash while it is below. Decided at each daily close, filled at that close, fee each side. With join = true the account
        takes the position the rule says at the first close after the start (the rule is a state, not an event).
    B · First-tap daily support (config zones.coins): Coin Zones' own zone engine (public/engine.js + public/holdodds.js,
