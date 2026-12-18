@@ -86,9 +86,18 @@ jobs:
       - name: Cycle DCA warning
         if: ${{ steps.cycledca.outcome == 'failure' }}
         run: echo "::warning::Cycle DCA did not update this run; other tabs saved. It keeps its last good files until the next successful run."
+      - name: Book Rules (06), 200-day trend, first-tap daily supports (byte-identical Coin Zones zone engine) and the S&P 500 + 5% BTC mix
+        id: bookrules
+        # Like the other tabs: a failure here must not stop them from saving; book-rules.js writes nothing on failure.
+        continue-on-error: true
+        run: node build/book-rules.js md
+      - name: Book Rules warning
+        if: ${{ steps.bookrules.outcome == 'failure' }}
+        run: echo "::warning::Book Rules did not update this run; other tabs saved. It keeps its last good files until the next successful run."
       - name: Tests
         run: |
           node tests/cycle-dca.js
+          node tests/book-rules.js md
           node tests/mss-rvol.js
           node tests/manual.js
           node tests/parity-ledgers.js md
@@ -119,6 +128,7 @@ jobs:
           git add public/mss-rvol.json
           [ -f public/signal-desk.json ] && git add public/signal-desk.json
           [ -f public/cycle-dca.json ] && git add public/cycle-dca.json
+          [ -f public/book-rules.json ] && git add public/book-rules.json
           [ -f public/pnl.json ] && git add public/pnl.json
           [ -f public/structure.json ] && git add public/structure.json
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi

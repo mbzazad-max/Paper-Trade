@@ -1,0 +1,9 @@
+{
+ "_about": "06 · Book Rules (owner, 18 Dec 2026): the three rules that passed the book backtests (Trading project: knowledge/claude/books/). A: hold BTC, ETH, SOL while the daily close is above the 200-day average (join = take the position the rule says at the first close after the start). B: buy the first tap in 365 days of a Coin Zones 1D support zone (rebuilt weekly, Hold Odds tap rule), limit at the zone top on the first 4H candle that trades into it, stop 0.75 daily ATR under the zone, half at +1R, then breakeven and a trail under confirmed 4H swing lows, max 120 4H candles; $1,000 a trade, one per coin at a time. C: 95% S&P 500 + 5% BTC, rebalanced each quarter. All on closed Market-Data candles; no owner buttons.",
+ "trend": { "coins": ["BTC", "ETH", "SOL"], "size": 10000, "sma": 200, "fee_pct": 0.1, "join": true },
+ "zones": {
+  "coins": ["BTC", "ETH", "BNB", "SOL", "XRP", "ADA", "DOGE", "LINK", "LTC", "XLM", "SUI", "NEAR", "ICP", "UNI", "AAVE", "LDO", "INJ", "WLD", "TAO", "ZEC", "ENA", "JUP", "PEPE"],
+  "size": 1000, "capital": 10000, "fee_pct": 0.1, "stop_atr": 0.75, "max_bars": 120
+ },
+ "slice": { "stock": "tv/SP_SPX", "btc_weight": 0.05, "capital": 100000, "fee_pct": 0.1 }
+}
