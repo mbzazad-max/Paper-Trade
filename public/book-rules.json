@@ -1,0 +1,238 @@
+{
+ "generated": "2026-12-18 09:22",
+ "start": 1797638400,
+ "started": false,
+ "source": "Market-Data closed candles only: Binance <COIN>USDT 1D and 4H, tv/SP_SPX 1D (owner PC upload). Zones: Coin Zones engine + Hold Odds tap rule (byte-identical copies).",
+ "trend": {
+  "coins": [
+   "BTC",
+   "ETH",
+   "SOL"
+  ],
+  "size": 10000,
+  "sma": 200,
+  "fee_pct": 0.1,
+  "join": true,
+  "capital": 30000,
+  "value": 30000,
+  "per": [
+   {
+    "sym": "BTC",
+    "price": 44843.37,
+    "last_close": 1797552000,
+    "sma": 69182.956,
+    "above": false,
+    "dist_pct": -35.18,
+    "held": false,
+    "entry": null,
+    "entry_t": null,
+    "qty": 0,
+    "value": 10000,
+    "pnl": 0,
+    "waiting": false,
+    "switches": 0,
+    "trades": []
+   },
+   {
+    "sym": "ETH",
+    "price": 1437.69,
+    "last_close": 1797552000,
+    "sma": 2045.0878,
+    "above": false,
+    "dist_pct": -29.7,
+    "held": false,
+    "entry": null,
+    "entry_t": null,
+    "qty": 0,
+    "value": 10000,
+    "pnl": 0,
+    "waiting": false,
+    "switches": 0,
+    "trades": []
+   },
+   {
+    "sym": "SOL",
+    "price": 56.11,
+    "last_close": 1797552000,
+    "sma": 85.4117,
+    "above": false,
+    "dist_pct": -34.31,
+    "held": false,
+    "entry": null,
+    "entry_t": null,
+    "qty": 0,
+    "value": 10000,
+    "pnl": 0,
+    "waiting": false,
+    "switches": 0,
+    "trades": []
+   }
+  ],
+  "pnl": 0
+ },
+ "zones": {
+  "coins": [
+   "BTC",
+   "ETH",
+   "BNB",
+   "SOL",
+   "XRP",
+   "ADA",
+   "DOGE",
+   "LINK",
+   "LTC",
+   "XLM",
+   "SUI",
+   "NEAR",
+   "ICP",
+   "UNI",
+   "AAVE",
+   "LDO",
+   "INJ",
+   "WLD",
+   "TAO",
+   "ZEC",
+   "ENA",
+   "JUP",
+   "PEPE"
+  ],
+  "size": 1000,
+  "capital": 10000,
+  "fee_pct": 0.1,
+  "stop_atr": 0.75,
+  "max_bars": 120,
+  "realized": 0,
+  "open_pnl": 0,
+  "closed": 0,
+  "wins": 0,
+  "avg_R": null,
+  "open": [],
+  "trades": [],
+  "watch": [
+   {
+    "sym": "BTC",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "ETH",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "BNB",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "SOL",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "XRP",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "ADA",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "DOGE",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "LINK",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "LTC",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "XLM",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "SUI",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "NEAR",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "ICP",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "UNI",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "AAVE",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "LDO",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "INJ",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "WLD",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "TAO",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "ZEC",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "ENA",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "JUP",
+    "skipped": null,
+    "zones": []
+   },
+   {
+    "sym": "PEPE",
+    "skipped": null,
+    "zones": []
+   }
+  ],
+  "net": 0
+ },
+ "slice": {
+  "stock": "tv/SP_SPX",
+  "btc_weight": 0.05,
+  "capital": 100000,
+  "rebalances": [],
+  "n_rebalances": 0,
+  "stock_last": 1797552000
+ }
+}
