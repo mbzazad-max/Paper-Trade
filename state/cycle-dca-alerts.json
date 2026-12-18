@@ -11,7 +11,10 @@
   "ETH|2026-12-05|1",
   "BNB|2026-12-05|1",
   "DOGE|2026-12-05|1",
-  "ARB|2026-12-15|1"
+  "ARB|2026-12-15|1",
+  "XRP|2026-12-16|1",
+  "DOGE|2026-12-16|1",
+  "LINK|2026-12-14|1"
  ],
  "log": [
   {
@@ -68,6 +71,21 @@
    "id": "ARB|2026-12-15|1",
    "at": "2026-12-17T00:10",
    "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/12"
+  },
+  {
+   "id": "XRP|2026-12-16|1",
+   "at": "2026-12-18T00:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/13"
+  },
+  {
+   "id": "DOGE|2026-12-16|1",
+   "at": "2026-12-18T00:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/14"
+  },
+  {
+   "id": "LINK|2026-12-14|1",
+   "at": "2026-12-18T00:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/15"
   }
  ],
  "seeded": "2026-11-28T09:35"
