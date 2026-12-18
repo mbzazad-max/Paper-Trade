@@ -27,12 +27,13 @@ function started() {
     coins: [{ sym: 'BTC', qty: 0.08, avg: 62500, cost: 5000, price: 63750, last_close: LC, value: 5100, unrealized: 100, realized: 0, buys: 1, sells: 0, low: { day: '2026-11-20', v: 58952 }, expired: false, status: '', signs: sg(['div', 'd10']), fired: 2, low_buys: [{ n: 1, day: '2026-11-23', px: 62500, skipped: null }], episode: 'BTC|2026-11-20' },
       { sym: 'ETH', qty: 0, avg: null, cost: 0, price: 1660, last_close: LC, value: 0, unrealized: 0, realized: 0, buys: 0, sells: 0, low: { day: '2026-11-20', v: 1600 }, expired: false, status: '', signs: sg([]), fired: 0, low_buys: [], episode: 'ETH|2026-11-20' }],
     trades: [{ kind: 'buy', sym: 'BTC', n: 1, day: '2026-11-23', px: 62500, qty: 0.08, usd: 5000, low: '2026-11-20', signs: ['div', 'd10'] }], skipped: [] };
-  return { 'paper.json': paper, 's083-paper.json': s083, 'cycle-dca.json': cyc };
+  const book = JSON.parse(fs.readFileSync(path.join(__dirname, 'book-rules.fixture.json'), 'utf8'));   // a real build from 1 Jun 2025 (tests/book-rules.js makes the live one)
+  return { 'paper.json': paper, 's083-paper.json': s083, 'cycle-dca.json': cyc, 'book-rules.json': book };
 }
 
 async function open(files, isOwner) {
   const errors = [], posts = [], vc = new VirtualConsole(); vc.on('jsdomError', (e) => errors.push(String(e.message || e)));
-  const html = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8').replace(/<script src="(cloud|app|mss-rvol-ui|signal-desk-engine|signal-desk-ui|cycle-dca-ui)\.js"><\/script>/g, '').replace(/<link[^>]*fonts[^>]*>/g, '');
+  const html = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8').replace(/<script src="(cloud|app|mss-rvol-ui|signal-desk-engine|signal-desk-ui|cycle-dca-ui|book-rules-ui)\.js"><\/script>/g, '').replace(/<link[^>]*fonts[^>]*>/g, '');
   const dom = new JSDOM(html, { url: 'https://dashboards.example/paper-trade/', runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w) {
       const noop = () => {}, ctx = new Proxy({}, { get: (o, k) => (k in o ? o[k] : noop), set: (o, k, v) => { o[k] = v; return true; } });
@@ -52,7 +53,7 @@ async function open(files, isOwner) {
         return { ok: true, status: 200, json: async () => JSON.parse(fs.readFileSync(f, 'utf8')) };
       };
     } });
-  for (const f of ['cloud.js', 'mss-rvol-ui.js', 'signal-desk-engine.js', 'signal-desk-ui.js', 'cycle-dca-ui.js', 'app.js']) { const s = dom.window.document.createElement('script'); s.textContent = fs.readFileSync(path.join(PUB, f), 'utf8'); dom.window.document.body.appendChild(s); }
+  for (const f of ['cloud.js', 'mss-rvol-ui.js', 'signal-desk-engine.js', 'signal-desk-ui.js', 'cycle-dca-ui.js', 'book-rules-ui.js', 'app.js']) { const s = dom.window.document.createElement('script'); s.textContent = fs.readFileSync(path.join(PUB, f), 'utf8'); dom.window.document.body.appendChild(s); }
   await sleep(300);
   return { d: dom.window.document, errors, posts };
 }
@@ -61,7 +62,7 @@ const tabs = async (d, fn) => { for (const t of ['mss', 's083']) { d.querySelect
 (async () => {
   // 1. the real built files
   let { d, errors } = await open(null, false);
-  assert.deepEqual([...d.querySelectorAll('[data-tab]')].map((b) => b.textContent), ['01 · Top 20 P&L — with MSS', '02 · s083 Participation Regime', '03 · MSS-RVOL', '04 · RSI Signal Desk', '05 · Cycle DCA']);
+  assert.deepEqual([...d.querySelectorAll('[data-tab]')].map((b) => b.textContent), ['01 · Top 20 P&L — with MSS', '02 · s083 Participation Regime', '03 · MSS-RVOL', '04 · RSI Signal Desk', '05 · Cycle DCA', '06 · Book Rules']);
   assert.equal(d.querySelector('h1').textContent, 'Paper-Trade'); assert(d.querySelector('.dash-back'), 'link back to all dashboards missing');
   const real = JSON.parse(fs.readFileSync(path.join(PUB, 'paper.json'), 'utf8'));
   await tabs(d, (t, txt) => { if (!real.started) assert.match(txt, /Not started yet/, t); assert(txt.length > 40, t + ' empty'); });
@@ -73,6 +74,8 @@ const tabs = async (d, fn) => { for (const t of ['mss', 's083']) { d.querySelect
   assert.equal(d.querySelectorAll('#sd button[data-do]').length, 0, 'the Signal Desk has no owner buttons');
   d.querySelector('[data-tab="cycle-dca"]').click(); await sleep(20);
   assert.match(d.getElementById('main').textContent, /Cycle DCA/); assert.equal(d.querySelectorAll('[data-cd-do]').length, 0, 'Cycle DCA: no buttons for a visitor');
+  d.querySelector('[data-tab="book-rules"]').click(); await sleep(20);
+  assert.match(d.getElementById('main').textContent, /06 · Book Rules/);
   assert.deepEqual(errors, []);
   // 2a. started, visitor
   ({ d, errors } = await open(started(), false));
@@ -82,6 +85,8 @@ const tabs = async (d, fn) => { for (const t of ['mss', 's083']) { d.querySelect
   assert.equal(d.querySelectorAll('button[data-mrv-action]').length, 0, 'visitor must not see MSS-RVOL owner actions');
   d.querySelector('[data-tab="cycle-dca"]').click(); await sleep(20);
   assert.match(d.getElementById('main').textContent, /Buy 1/); assert.equal(d.querySelectorAll('[data-cd-do]').length, 0, 'visitor must not see Cycle DCA sells'); assert.equal(d.getElementById('ghRefresh').hidden, true, 'a visitor must not see Refresh');
+  d.querySelector('[data-tab="book-rules"]').click(); await sleep(20);
+  { const txt = d.getElementById('main').textContent; assert.match(txt, /A · 200-day trend/); assert.match(txt, /B · First tap/); assert.match(txt, /C · S&P 500 with a 5% BTC slice/); assert.match(txt, /Closed trades/); assert.equal(d.querySelectorAll('#main button').length, 0, 'Book Rules has no buttons'); }
   assert.deepEqual(errors, []);
   // 2b. started, owner
   let posts; ({ d, errors, posts } = await open(started(), true));
@@ -105,6 +110,6 @@ const tabs = async (d, fn) => { for (const t of ['mss', 's083']) { d.querySelect
   assert.deepEqual(p1, { tab: 'cycle-dca', sym: 'BTC', kind: 'book', percent: 25, trade_id: 'BTC|2026-11-20', journal_count: 4, last_close: LC });
   errors = errors.filter((x) => !/^alert: Sent, not filled yet/.test(x));
   assert.deepEqual(errors, []);
-  console.log('render: ok (Coin Zones look; 5 tabs incl. Cycle DCA; old tabs unchanged; visitor and owner views; manual actions validated)');
+  console.log('render: ok (Coin Zones look; 6 tabs incl. Cycle DCA and Book Rules; old tabs unchanged; visitor and owner views; manual actions validated)');
   process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });
