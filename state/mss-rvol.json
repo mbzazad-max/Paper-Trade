@@ -52,11 +52,11 @@
       "realized": -143.40994891843002,
       "peak": 2000,
       "dd": -9.176623843448395,
-      "last_hour": 1798005600,
+      "last_hour": 1798009200,
       "manualBlock": false,
-      "last_close": 1797998400,
-      "price": 1523.12,
-      "updated": 1798009200
+      "last_close": 1798012800,
+      "price": 1528.12,
+      "updated": 1798012800
     },
     "SOL": {
       "cash": 0,
@@ -79,11 +79,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": -3.6499035630408128,
-      "last_hour": 1798005600,
+      "last_hour": 1798009200,
       "manualBlock": false,
-      "last_close": 1797998400,
-      "price": 58.58,
-      "updated": 1798009200
+      "last_close": 1798012800,
+      "price": 59.22,
+      "updated": 1798012800
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -148,11 +148,11 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798005600,
+      "last_hour": 1798009200,
       "manualBlock": false,
-      "last_close": 1797998400,
-      "price": 0.1193,
-      "updated": 1798009200
+      "last_close": 1798012800,
+      "price": 0.1215,
+      "updated": 1798012800
     },
     "DOGE": {
       "cash": 0,
@@ -175,11 +175,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": -4.189588726953275,
-      "last_hour": 1798005600,
+      "last_hour": 1798009200,
       "manualBlock": false,
-      "last_close": 1797998400,
-      "price": 0.04926,
-      "updated": 1798009200
+      "last_close": 1798012800,
+      "price": 0.04962,
+      "updated": 1798012800
     },
     "ZEC": {
       "cash": 0,
@@ -201,12 +201,12 @@
       "closed": [],
       "realized": 0,
       "peak": 2000,
-      "dd": -9.34474275476913,
-      "last_hour": 1798005600,
+      "dd": -9.395701302967685,
+      "last_hour": 1798009200,
       "manualBlock": false,
-      "last_close": 1797998400,
-      "price": 712.4,
-      "updated": 1798009200
+      "last_close": 1798012800,
+      "price": 711.2,
+      "updated": 1798012800
     }
   }
 }
