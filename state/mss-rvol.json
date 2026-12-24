@@ -52,11 +52,11 @@
       "realized": -143.40994891843002,
       "peak": 2000,
       "dd": -10.503145827077809,
-      "last_hour": 1798146000,
+      "last_hour": 1798149600,
       "manualBlock": false,
       "last_close": 1798142400,
-      "price": 1548.93,
-      "updated": 1798149600
+      "price": 1557.29,
+      "updated": 1798153200
     },
     "SOL": {
       "cash": 0,
@@ -79,11 +79,11 @@
       "realized": 0,
       "peak": 2030.3166947027607,
       "dd": -3.6499035630408128,
-      "last_hour": 1798146000,
+      "last_hour": 1798149600,
       "manualBlock": false,
       "last_close": 1798142400,
-      "price": 60.38,
-      "updated": 1798149600
+      "price": 60.92,
+      "updated": 1798153200
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -148,11 +148,11 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798146000,
+      "last_hour": 1798149600,
       "manualBlock": false,
       "last_close": 1798142400,
-      "price": 0.1291,
-      "updated": 1798149600
+      "price": 0.1307,
+      "updated": 1798153200
     },
     "DOGE": {
       "cash": 0,
@@ -175,11 +175,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": -5.551084624053015,
-      "last_hour": 1798146000,
+      "last_hour": 1798149600,
       "manualBlock": false,
       "last_close": 1798142400,
-      "price": 0.04973,
-      "updated": 1798149600
+      "price": 0.04988,
+      "updated": 1798153200
     },
     "ZEC": {
       "cash": 0,
@@ -190,8 +190,8 @@
         "entry": 782.9913,
         "initial_atr": 36.860295773273194,
         "initial_stop": 672.4104126801805,
-        "stop": 672.4104126801805,
-        "highest": 799,
+        "stop": 675.0624913934822,
+        "highest": 820.9,
         "entry_rvol": 14.736513516261404,
         "entry_cash": 2000,
         "qty": 2.55175504249153,
@@ -200,13 +200,13 @@
       },
       "closed": [],
       "realized": 0,
-      "peak": 2000,
+      "peak": 2049.807601286909,
       "dd": -11.6888359719027,
-      "last_hour": 1798146000,
+      "last_hour": 1798149600,
       "manualBlock": false,
       "last_close": 1798142400,
-      "price": 765.8,
-      "updated": 1798149600
+      "price": 804.5,
+      "updated": 1798153200
     }
   }
 }
