@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 00:10",
+ "generated": "2026-12-25 00:20",
  "start": 1797638400,
  "started": true,
  "source": "Market-Data closed candles only: Binance <COIN>USDT 1D and 4H, tv/SP_SPX 1D (owner PC upload). Zones: Coin Zones engine + Hold Odds tap rule (byte-identical copies).",
@@ -407,15 +407,15 @@
    }
   ],
   "n_rebalances": 1,
-  "value": 100502.12,
-  "pnl": 502.12,
-  "return_pct": 0.5,
-  "w_now": 5.19,
-  "last_close": 1798070400,
-  "spx": 7378.44,
-  "btc": 47067.71,
-  "spx_only_pct": 0.3,
+  "value": 101417.83,
+  "pnl": 1417.83,
+  "return_pct": 1.42,
+  "w_now": 5.38,
+  "last_close": 1798156800,
+  "spx": 7430.93,
+  "btc": 49212.94,
+  "spx_only_pct": 1.01,
   "next_rebalance": "2027-01-01",
-  "stock_last": 1798070400
+  "stock_last": 1798156800
  }
 }
