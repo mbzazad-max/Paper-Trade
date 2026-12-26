@@ -32,6 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main   # latest main, not the commit this run was queued on (a queued run on the old commit could not save)
           fetch-depth: 1
       - name: Coin Zones, Signal Desk and cycle engine files must be byte-identical to the originals
         run: sha256sum -c --quiet reference/SOURCE_SHA256SUMS
@@ -133,7 +134,7 @@ jobs:
           [ -f public/structure.json ] && git add public/structure.json
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git commit -q -m "Paper-Trade build $(date -u '+%Y-%m-%d %H:%M') UTC (${{ github.event.inputs.reason || github.event_name }})"
-          for i in 1 2 3 4 5; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; sleep $((i*2)); done
+          for i in 1 2 3 4 5; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main || { echo '::warning::Rebase failed, retrying'; git rebase --abort 2>/dev/null; }; sleep $((i*2)); done
           echo "::error::Could not save the build."; exit 1
       - name: Deploy to Cloudflare
         env:
