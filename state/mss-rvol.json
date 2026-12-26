@@ -52,11 +52,11 @@
       "realized": -143.40994891843002,
       "peak": 2000,
       "dd": -10.503145827077809,
-      "last_hour": 1798236000,
+      "last_hour": 1798243200,
       "manualBlock": false,
-      "last_close": 1798228800,
-      "price": 1588.63,
-      "updated": 1798239600
+      "last_close": 1798243200,
+      "price": 1588.51,
+      "updated": 1798246800
     },
     "SOL": {
       "cash": 0,
@@ -67,7 +67,7 @@
         "entry": 60.44020499999999,
         "initial_atr": 1.5168529637934032,
         "initial_stop": 55.889646108619786,
-        "stop": 57.42596925463943,
+        "stop": 57.481971450736616,
         "highest": 62.69,
         "entry_rvol": 3.933145421932232,
         "entry_cash": 2000,
@@ -79,11 +79,11 @@
       "realized": 0,
       "peak": 2059.3636576573767,
       "dd": -3.6499035630408128,
-      "last_hour": 1798236000,
+      "last_hour": 1798243200,
       "manualBlock": false,
-      "last_close": 1798228800,
-      "price": 61.34,
-      "updated": 1798239600
+      "last_close": 1798243200,
+      "price": 61.23,
+      "updated": 1798246800
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -148,11 +148,11 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798236000,
+      "last_hour": 1798243200,
       "manualBlock": false,
-      "last_close": 1798228800,
-      "price": 0.1293,
-      "updated": 1798239600
+      "last_close": 1798243200,
+      "price": 0.1317,
+      "updated": 1798246800
     },
     "DOGE": {
       "cash": 0,
@@ -175,11 +175,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": -5.551084624053015,
-      "last_hour": 1798236000,
+      "last_hour": 1798243200,
       "manualBlock": false,
-      "last_close": 1798228800,
-      "price": 0.05019,
-      "updated": 1798239600
+      "last_close": 1798243200,
+      "price": 0.05021,
+      "updated": 1798246800
     },
     "ZEC": {
       "cash": 0,
@@ -202,11 +202,11 @@
       "realized": 0,
       "peak": 2100.766149485465,
       "dd": -11.6888359719027,
-      "last_hour": 1798236000,
+      "last_hour": 1798243200,
       "manualBlock": false,
-      "last_close": 1798228800,
-      "price": 815.3,
-      "updated": 1798239600
+      "last_close": 1798243200,
+      "price": 817,
+      "updated": 1798246800
     }
   }
 }

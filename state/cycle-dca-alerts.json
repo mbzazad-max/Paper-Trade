@@ -18,7 +18,8 @@
   "SOL|2026-12-16|1",
   "LINK|2026-12-14|2",
   "ARB|2026-12-15|2",
-  "DOGE|2026-12-16|2"
+  "DOGE|2026-12-16|2",
+  "XRP|2026-12-16|2"
  ],
  "log": [
   {
@@ -110,6 +111,11 @@
    "id": "DOGE|2026-12-16|2",
    "at": "2026-12-20T00:10",
    "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/21"
+  },
+  {
+   "id": "XRP|2026-12-16|2",
+   "at": "2026-12-26T01:10",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/22"
   }
  ],
  "seeded": "2026-11-28T09:35"
