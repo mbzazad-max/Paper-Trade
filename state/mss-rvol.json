@@ -52,11 +52,11 @@
       "realized": -143.40994891843002,
       "peak": 2000,
       "dd": -10.503145827077809,
-      "last_hour": 1798279200,
+      "last_hour": 1798282800,
       "manualBlock": false,
-      "last_close": 1798272000,
-      "price": 1574.98,
-      "updated": 1798282800
+      "last_close": 1798286400,
+      "price": 1574.06,
+      "updated": 1798286400
     },
     "SOL": {
       "cash": 0,
@@ -79,11 +79,11 @@
       "realized": 0,
       "peak": 2059.3636576573767,
       "dd": -4.231447347331308,
-      "last_hour": 1798279200,
+      "last_hour": 1798282800,
       "manualBlock": false,
-      "last_close": 1798272000,
-      "price": 60.21,
-      "updated": 1798282800
+      "last_close": 1798286400,
+      "price": 60.02,
+      "updated": 1798286400
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -148,11 +148,11 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798279200,
+      "last_hour": 1798282800,
       "manualBlock": false,
-      "last_close": 1798272000,
-      "price": 0.1288,
-      "updated": 1798282800
+      "last_close": 1798286400,
+      "price": 0.128,
+      "updated": 1798286400
     },
     "DOGE": {
       "cash": 0,
@@ -175,11 +175,11 @@
       "realized": 0,
       "peak": 2000,
       "dd": -5.551084624053015,
-      "last_hour": 1798279200,
+      "last_hour": 1798282800,
       "manualBlock": false,
-      "last_close": 1798272000,
-      "price": 0.04942,
-      "updated": 1798282800
+      "last_close": 1798286400,
+      "price": 0.04924,
+      "updated": 1798286400
     },
     "ZEC": {
       "cash": 0,
@@ -202,11 +202,11 @@
       "realized": 0,
       "peak": 2100.766149485465,
       "dd": -11.6888359719027,
-      "last_hour": 1798279200,
+      "last_hour": 1798282800,
       "manualBlock": false,
-      "last_close": 1798272000,
-      "price": 808.4,
-      "updated": 1798282800
+      "last_close": 1798286400,
+      "price": 807.4,
+      "updated": 1798286400
     }
   }
 }
