@@ -52,11 +52,11 @@
       "realized": -143.40994891843002,
       "peak": 2000,
       "dd": -10.503145827077809,
-      "last_hour": 1798380000,
+      "last_hour": 1798383600,
       "manualBlock": false,
-      "last_close": 1798372800,
-      "price": 1594.22,
-      "updated": 1798383600
+      "last_close": 1798387200,
+      "price": 1599.32,
+      "updated": 1798387200
     },
     "SOL": {
       "cash": 0,
@@ -79,11 +79,11 @@
       "realized": 0,
       "peak": 2059.3636576573767,
       "dd": -4.519955121012975,
-      "last_hour": 1798380000,
+      "last_hour": 1798383600,
       "manualBlock": false,
-      "last_close": 1798372800,
-      "price": 60.44,
-      "updated": 1798383600
+      "last_close": 1798387200,
+      "price": 60.77,
+      "updated": 1798387200
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -148,11 +148,11 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798380000,
+      "last_hour": 1798383600,
       "manualBlock": false,
-      "last_close": 1798372800,
-      "price": 0.1293,
-      "updated": 1798383600
+      "last_close": 1798387200,
+      "price": 0.1295,
+      "updated": 1798387200
     },
     "DOGE": {
       "cash": 1870.32346692283,
@@ -190,11 +190,11 @@
       "realized": -129.67653307717,
       "peak": 2000,
       "dd": -6.483826653858504,
-      "last_hour": 1798380000,
+      "last_hour": 1798383600,
       "manualBlock": false,
-      "last_close": 1798372800,
-      "price": 0.04853,
-      "updated": 1798383600
+      "last_close": 1798387200,
+      "price": 0.04865,
+      "updated": 1798387200
     },
     "ZEC": {
       "cash": 0,
@@ -217,11 +217,11 @@
       "realized": 0,
       "peak": 2100.766149485465,
       "dd": -11.6888359719027,
-      "last_hour": 1798380000,
+      "last_hour": 1798383600,
       "manualBlock": false,
-      "last_close": 1798372800,
-      "price": 809.9,
-      "updated": 1798383600
+      "last_close": 1798387200,
+      "price": 811.2,
+      "updated": 1798387200
     }
   }
 }
