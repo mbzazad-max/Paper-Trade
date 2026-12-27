@@ -52,11 +52,11 @@
       "realized": -143.40994891843002,
       "peak": 2000,
       "dd": -10.503145827077809,
-      "last_hour": 1798372800,
+      "last_hour": 1798376400,
       "manualBlock": false,
       "last_close": 1798372800,
-      "price": 1592.91,
-      "updated": 1798376400
+      "price": 1586.11,
+      "updated": 1798380000
     },
     "SOL": {
       "cash": 0,
@@ -79,11 +79,11 @@
       "realized": 0,
       "peak": 2059.3636576573767,
       "dd": -4.519955121012975,
-      "last_hour": 1798372800,
+      "last_hour": 1798376400,
       "manualBlock": false,
       "last_close": 1798372800,
-      "price": 60.48,
-      "updated": 1798376400
+      "price": 60.15,
+      "updated": 1798380000
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -148,38 +148,53 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798372800,
+      "last_hour": 1798376400,
       "manualBlock": false,
       "last_close": 1798372800,
-      "price": 0.1298,
-      "updated": 1798376400
+      "price": 0.1291,
+      "updated": 1798380000
     },
     "DOGE": {
-      "cash": 0,
-      "qty": 38958.32025465999,
-      "position": {
-        "id": "DOGE-1797984000",
-        "entry_t": 1797984000,
-        "entry": 0.05128563,
-        "initial_atr": 0.0013180828171832466,
-        "initial_stop": 0.047331381548450256,
-        "stop": 0.04808041559429685,
-        "highest": 0.05156,
-        "entry_rvol": 4.233363456156636,
-        "entry_cash": 2000,
-        "qty": 38958.32025465999,
-        "parts": [],
-        "realized": 0
-      },
-      "closed": [],
-      "realized": 0,
+      "cash": 1870.32346692283,
+      "qty": 0,
+      "position": null,
+      "closed": [
+        {
+          "id": "DOGE-1797984000",
+          "entry_t": 1797984000,
+          "entry": 0.05128563,
+          "initial_atr": 0.0013180828171832466,
+          "initial_stop": 0.047331381548450256,
+          "stop": 0.04808041559429685,
+          "highest": 0.05156,
+          "entry_rvol": 4.233363456156636,
+          "entry_cash": 2000,
+          "qty": 38958.32025465999,
+          "parts": [
+            {
+              "t": 1798376400,
+              "price": 0.04805638,
+              "qty": 38958.32025466,
+              "pnl": -129.67653308,
+              "reason": "ATR stop",
+              "at": null
+            }
+          ],
+          "realized": -129.67653307717,
+          "exit_t": 1798376400,
+          "exit_price": 0.048056375386499706,
+          "outcome": "LOSS",
+          "reason": "ATR stop"
+        }
+      ],
+      "realized": -129.67653307717,
       "peak": 2000,
-      "dd": -5.920633510408624,
-      "last_hour": 1798372800,
+      "dd": -6.483826653858504,
+      "last_hour": 1798376400,
       "manualBlock": false,
       "last_close": 1798372800,
-      "price": 0.04878,
-      "updated": 1798376400
+      "price": 0.0484,
+      "updated": 1798380000
     },
     "ZEC": {
       "cash": 0,
@@ -202,11 +217,11 @@
       "realized": 0,
       "peak": 2100.766149485465,
       "dd": -11.6888359719027,
-      "last_hour": 1798372800,
+      "last_hour": 1798376400,
       "manualBlock": false,
       "last_close": 1798372800,
-      "price": 806.2,
-      "updated": 1798376400
+      "price": 802.7,
+      "updated": 1798380000
     }
   }
 }
