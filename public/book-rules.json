@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 03:08",
+ "generated": "2026-12-27 04:09",
  "start": 1797638400,
  "started": true,
  "source": "Market-Data closed candles only: Binance <COIN>USDT 1D and 4H, tv/SP_SPX 1D (owner PC upload). Zones: Coin Zones engine + Hold Odds tap rule (byte-identical copies).",
@@ -209,184 +209,184 @@
   "watch": [
    {
     "sym": "BTC",
-    "price": 49345.75,
-    "last_close": 1798329600,
+    "price": 49297.83,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "ETH",
-    "price": 1579.52,
-    "last_close": 1798329600,
+    "price": 1579.78,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "BNB",
-    "price": 467.2,
-    "last_close": 1798329600,
+    "price": 467.5,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "SOL",
-    "price": 59.98,
-    "last_close": 1798329600,
+    "price": 59.84,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "XRP",
-    "price": 0.8047,
-    "last_close": 1798329600,
+    "price": 0.8033,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "ADA",
-    "price": 0.1271,
-    "last_close": 1798329600,
+    "price": 0.1265,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "DOGE",
-    "price": 0.04892,
-    "last_close": 1798329600,
+    "price": 0.04847,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "LINK",
-    "price": 7.823,
-    "last_close": 1798329600,
+    "price": 7.785,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "LTC",
-    "price": 42.19,
-    "last_close": 1798329600,
+    "price": 41.81,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "XLM",
-    "price": 0.1157,
-    "last_close": 1798329600,
+    "price": 0.115,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "SUI",
-    "price": 0.5707,
-    "last_close": 1798329600,
+    "price": 0.5647,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "NEAR",
-    "price": 2.252,
-    "last_close": 1798329600,
+    "price": 2.238,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "ICP",
-    "price": 1.419,
-    "last_close": 1798329600,
+    "price": 1.412,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "UNI",
-    "price": 4.547,
-    "last_close": 1798329600,
+    "price": 4.51,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "AAVE",
-    "price": 95.03,
-    "last_close": 1798329600,
+    "price": 94.63,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "LDO",
-    "price": 0.2177,
-    "last_close": 1798329600,
+    "price": 0.2169,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "INJ",
-    "price": 5.184,
-    "last_close": 1798329600,
+    "price": 5.141,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "WLD",
-    "price": 0.2556,
-    "last_close": 1798329600,
+    "price": 0.2525,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "TAO",
-    "price": 185.8,
-    "last_close": 1798329600,
+    "price": 181.6,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "ZEC",
-    "price": 804.6,
-    "last_close": 1798329600,
+    "price": 806.8,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "ENA",
-    "price": 0.1302,
-    "last_close": 1798329600,
+    "price": 0.1282,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "JUP",
-    "price": 0.1973,
-    "last_close": 1798329600,
+    "price": 0.1959,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
    },
    {
     "sym": "PEPE",
-    "price": 0.00000385,
-    "last_close": 1798329600,
+    "price": 0.00000377,
+    "last_close": 1798344000,
     "built": 1798329600,
     "skipped": null,
     "zones": []
