@@ -66,11 +66,11 @@
       "realized": -167.62765568721397,
       "peak": 2000,
       "dd": -10.503145827077809,
-      "last_hour": 1798477200,
+      "last_hour": 1798484400,
       "manualBlock": false,
-      "last_close": 1798473600,
-      "price": 1544.17,
-      "updated": 1798480800
+      "last_close": 1798488000,
+      "price": 1549.99,
+      "updated": 1798488000
     },
     "SOL": {
       "cash": 1937.0755166748452,
@@ -108,11 +108,11 @@
       "realized": -62.924483325154824,
       "peak": 2059.3636576573767,
       "dd": -5.938151842576467,
-      "last_hour": 1798477200,
+      "last_hour": 1798484400,
       "manualBlock": false,
-      "last_close": 1798473600,
-      "price": 59.16,
-      "updated": 1798480800
+      "last_close": 1798488000,
+      "price": 59.22,
+      "updated": 1798488000
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -177,11 +177,11 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798477200,
+      "last_hour": 1798484400,
       "manualBlock": false,
-      "last_close": 1798473600,
-      "price": 0.1218,
-      "updated": 1798480800
+      "last_close": 1798488000,
+      "price": 0.1211,
+      "updated": 1798488000
     },
     "DOGE": {
       "cash": 1870.32346692283,
@@ -219,11 +219,11 @@
       "realized": -129.67653307717,
       "peak": 2000,
       "dd": -6.483826653858504,
-      "last_hour": 1798477200,
+      "last_hour": 1798484400,
       "manualBlock": false,
-      "last_close": 1798473600,
-      "price": 0.04715,
-      "updated": 1798480800
+      "last_close": 1798488000,
+      "price": 0.04698,
+      "updated": 1798488000
     },
     "ZEC": {
       "cash": 0,
@@ -246,11 +246,11 @@
       "realized": 0,
       "peak": 2107.64555349227,
       "dd": -11.6888359719027,
-      "last_hour": 1798477200,
+      "last_hour": 1798484400,
       "manualBlock": false,
-      "last_close": 1798473600,
-      "price": 791,
-      "updated": 1798480800
+      "last_close": 1798488000,
+      "price": 797,
+      "updated": 1798488000
     }
   }
 }
