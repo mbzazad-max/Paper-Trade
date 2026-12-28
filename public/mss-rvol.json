@@ -1,7 +1,7 @@
 {
   "version": 1,
   "started": true,
-  "generated": "2026-12-28T04:09:54.000Z",
+  "generated": "2026-12-28T05:11:00.000Z",
   "source": "mbzazad-max/market-data",
   "method": "9-way confirmed Swing-7; native 4H + 2H/3H aggregated from 1H",
   "entry_rvol": 2,
@@ -17,15 +17,15 @@
   "coins": [
     {
       "sym": "ZEC",
-      "equity": 2030.95293845,
+      "equity": 2008.27638451,
       "cash": 0,
-      "return_pct": 1.54764692,
+      "return_pct": 0.41381923,
       "realized": 0,
-      "unrealized": 30.95293845,
-      "price": 797.1,
+      "unrealized": 8.27638451,
+      "price": 788.2,
       "last_close": 1798430400,
-      "last_hour": 1798426800,
-      "refresh_at": 1798430400,
+      "last_hour": 1798430400,
+      "refresh_at": 1798434000,
       "last_4h_price": 797.1,
       "rv_4h": 0.658214,
       "state_4h": 1,
@@ -39,7 +39,7 @@
         "entry_rvol": 14.73651352,
         "left_pct": 100,
         "hold": false,
-        "pnl": 30.95293845,
+        "pnl": 8.27638451,
         "parts": []
       },
       "closed": 0,
@@ -51,15 +51,15 @@
     },
     {
       "sym": "SOL",
-      "equity": 1960.00984119,
+      "equity": 1955.71881257,
       "cash": 0,
-      "return_pct": -1.99950794,
+      "return_pct": -2.21405937,
       "realized": 0,
-      "unrealized": -39.99015881,
-      "price": 59.38,
+      "unrealized": -44.28118743,
+      "price": 59.25,
       "last_close": 1798430400,
-      "last_hour": 1798426800,
-      "refresh_at": 1798430400,
+      "last_hour": 1798430400,
+      "refresh_at": 1798434000,
       "last_4h_price": 59.38,
       "rv_4h": 1.00743529,
       "state_4h": 1,
@@ -73,7 +73,7 @@
         "entry_rvol": 3.93314542,
         "left_pct": 100,
         "hold": false,
-        "pnl": -39.99015881,
+        "pnl": -44.28118743,
         "parts": []
       },
       "closed": 0,
@@ -84,70 +84,16 @@
       "history": []
     },
     {
-      "sym": "ETH",
-      "equity": 1872.59190837,
-      "cash": 0,
-      "return_pct": -6.37040458,
-      "realized": -143.40994892,
-      "unrealized": 16.00185728,
-      "price": 1564.82,
-      "last_close": 1798430400,
-      "last_hour": 1798426800,
-      "refresh_at": 1798430400,
-      "last_4h_price": 1564.82,
-      "rv_4h": 1.0787084,
-      "state_4h": 1,
-      "manual_block": false,
-      "open": {
-        "id": "ETH-1797984000",
-        "entry": 1547.5733999999998,
-        "entry_t": 1797984000,
-        "stop": 1518.59937966,
-        "qty": 1.19847971,
-        "entry_rvol": 3.78910497,
-        "left_pct": 100,
-        "hold": false,
-        "pnl": 16.00185728,
-        "parts": []
-      },
-      "closed": 1,
-      "wins": 0,
-      "win_rate": 0,
-      "profit_factor": 0,
-      "max_dd": -10.50314583,
-      "history": [
-        {
-          "id": "ETH-1796832000",
-          "entry": 1527.82353,
-          "entry_t": 1796832000,
-          "exit_t": 1797282000,
-          "exit_price": 1421.1103641501154,
-          "pnl": -143.40994892,
-          "reason": "ATR stop",
-          "parts": [
-            {
-              "t": 1797282000,
-              "price": 1421.11036415,
-              "qty": 1.30774396,
-              "pnl": -143.40994892,
-              "reason": "ATR stop",
-              "at": null
-            }
-          ]
-        }
-      ]
-    },
-    {
       "sym": "DOGE",
       "equity": 1870.32346692,
       "cash": 1870.32346692,
       "return_pct": -6.48382665,
       "realized": -129.67653308,
       "unrealized": 0,
-      "price": 0.04773,
+      "price": 0.04754,
       "last_close": 1798430400,
-      "last_hour": 1798426800,
-      "refresh_at": 1798430400,
+      "last_hour": 1798430400,
+      "refresh_at": 1798434000,
       "last_4h_price": 0.04773,
       "rv_4h": 1.35837126,
       "state_4h": 1,
@@ -181,16 +127,70 @@
       ]
     },
     {
+      "sym": "ETH",
+      "equity": 1864.88527636,
+      "cash": 0,
+      "return_pct": -6.75573618,
+      "realized": -143.40994892,
+      "unrealized": 8.29522528,
+      "price": 1558.38,
+      "last_close": 1798430400,
+      "last_hour": 1798430400,
+      "refresh_at": 1798434000,
+      "last_4h_price": 1564.82,
+      "rv_4h": 1.0787084,
+      "state_4h": 1,
+      "manual_block": false,
+      "open": {
+        "id": "ETH-1797984000",
+        "entry": 1547.5733999999998,
+        "entry_t": 1797984000,
+        "stop": 1518.59937966,
+        "qty": 1.19847971,
+        "entry_rvol": 3.78910497,
+        "left_pct": 100,
+        "hold": false,
+        "pnl": 8.29522528,
+        "parts": []
+      },
+      "closed": 1,
+      "wins": 0,
+      "win_rate": 0,
+      "profit_factor": 0,
+      "max_dd": -10.50314583,
+      "history": [
+        {
+          "id": "ETH-1796832000",
+          "entry": 1527.82353,
+          "entry_t": 1796832000,
+          "exit_t": 1797282000,
+          "exit_price": 1421.1103641501154,
+          "pnl": -143.40994892,
+          "reason": "ATR stop",
+          "parts": [
+            {
+              "t": 1797282000,
+              "price": 1421.11036415,
+              "qty": 1.30774396,
+              "pnl": -143.40994892,
+              "reason": "ATR stop",
+              "at": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "sym": "ENA",
       "equity": 1597.53523175,
       "cash": 1597.53523175,
       "return_pct": -20.12323841,
       "realized": -402.46476825,
       "unrealized": 0,
-      "price": 0.1248,
+      "price": 0.1239,
       "last_close": 1798430400,
-      "last_hour": 1798426800,
-      "refresh_at": 1798430400,
+      "last_hour": 1798430400,
+      "refresh_at": 1798434000,
       "last_4h_price": 0.1248,
       "rv_4h": 0.99507057,
       "state_4h": 1,
@@ -243,8 +243,8 @@
       ]
     }
   ],
-  "total_equity": 9331.41338668,
-  "total_return_pct": -6.68586613,
-  "total_pnl": -668.58661332,
+  "total_equity": 9296.73917211,
+  "total_return_pct": -7.03260828,
+  "total_pnl": -703.26082789,
   "note": "Paper only; decisions use Market-Data saved candles. 2H/3H coverage is limited by rolling 1H history. A new sleeve waits for future confirmed signals."
 }
