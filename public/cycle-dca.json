@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 00:11",
+ "generated": "2026-12-31 00:21",
  "start": 1795910400,
  "started": true,
  "journal_count": 0,
@@ -14,10 +14,10 @@
   "swing"
  ],
  "cash": 5000,
- "value": 91754.94,
- "equity": 96754.94,
- "pnl": -3245.06,
- "return_pct": -3.25,
+ "value": 91652.99,
+ "equity": 96652.99,
+ "pnl": -3347.01,
+ "return_pct": -3.35,
  "coins": [
   {
    "sym": "BTC",
@@ -766,16 +766,16 @@
    "qty": 1.3653808,
    "avg": 3661.982,
    "cost": 5000,
-   "price": 3540.964,
-   "last_close": 1798502400,
-   "value": 4834.76,
-   "unrealized": -165.24,
+   "price": 3524.9,
+   "last_close": 1798588800,
+   "value": 4812.83,
+   "unrealized": -187.17,
    "realized": 0,
    "buys": 1,
    "sells": 0,
    "low": {
-    "day": "2026-12-29",
-    "v": 3540.96
+    "day": "2026-12-30",
+    "v": 3524.9
    },
    "expired": false,
    "status": "Bear",
@@ -783,7 +783,7 @@
     {
      "id": "div",
      "label": "RSI divergence at the low (setup)",
-     "fired": null,
+     "fired": "2026-12-30",
      "level": null
     },
     {
@@ -796,13 +796,13 @@
      "id": "rev",
      "label": "Key reversal: close above the low day's high",
      "fired": null,
-     "level": 3624.1
+     "level": 3572.8
     },
     {
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": null,
-     "level": 3632.26
+     "level": 3614.38
     },
     {
      "id": "swing",
@@ -814,12 +814,12 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 3678.21
+     "level": 3674.12
     }
    ],
-   "fired": 0,
+   "fired": 1,
    "low_buys": [],
-   "episode": "GOLD|2026-12-29"
+   "episode": "GOLD|2026-12-30"
   },
   {
    "sym": "SILVER",
@@ -828,16 +828,16 @@
    "qty": 112.2129,
    "avg": 44.558158,
    "cost": 5000,
-   "price": 41.1717,
-   "last_close": 1798502400,
-   "value": 4620,
-   "unrealized": -380,
+   "price": 40.4586,
+   "last_close": 1798588800,
+   "value": 4539.98,
+   "unrealized": -460.02,
    "realized": 0,
    "buys": 1,
    "sells": 0,
    "low": {
-    "day": "2026-12-29",
-    "v": 41.17
+    "day": "2026-12-30",
+    "v": 40.46
    },
    "expired": false,
    "status": "Bear",
@@ -845,7 +845,7 @@
     {
      "id": "div",
      "label": "RSI divergence at the low (setup)",
-     "fired": null,
+     "fired": "2026-12-30",
      "level": null
     },
     {
@@ -858,13 +858,13 @@
      "id": "rev",
      "label": "Key reversal: close above the low day's high",
      "fired": null,
-     "level": 42.96
+     "level": 41.71
     },
     {
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": null,
-     "level": 42.28
+     "level": 42.05
     },
     {
      "id": "swing",
@@ -876,12 +876,12 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 43.44
+     "level": 43.31
     }
    ],
-   "fired": 0,
+   "fired": 1,
    "low_buys": [],
-   "episode": "SILVER|2026-12-29"
+   "episode": "SILVER|2026-12-30"
   }
  ],
  "trades": [
