@@ -66,11 +66,11 @@
       "realized": -167.62765568721397,
       "peak": 2000,
       "dd": -10.503145827077809,
-      "last_hour": 1798682400,
+      "last_hour": 1798686000,
       "manualBlock": false,
-      "last_close": 1798675200,
-      "price": 1649.23,
-      "updated": 1798686000
+      "last_close": 1798689600,
+      "price": 1645.05,
+      "updated": 1798689600
     },
     "SOL": {
       "cash": 1937.0755166748452,
@@ -108,11 +108,11 @@
       "realized": -62.924483325154824,
       "peak": 2059.3636576573767,
       "dd": -5.938151842576467,
-      "last_hour": 1798682400,
+      "last_hour": 1798686000,
       "manualBlock": false,
-      "last_close": 1798675200,
-      "price": 61.45,
-      "updated": 1798686000
+      "last_close": 1798689600,
+      "price": 61.2,
+      "updated": 1798689600
     },
     "ENA": {
       "cash": 1597.5352317499282,
@@ -177,11 +177,11 @@
       "realized": -402.46476825007153,
       "peak": 2000,
       "dd": -20.123238412503586,
-      "last_hour": 1798682400,
+      "last_hour": 1798686000,
       "manualBlock": false,
-      "last_close": 1798675200,
-      "price": 0.1299,
-      "updated": 1798686000
+      "last_close": 1798689600,
+      "price": 0.131,
+      "updated": 1798689600
     },
     "DOGE": {
       "cash": 1870.32346692283,
@@ -219,11 +219,11 @@
       "realized": -129.67653307717,
       "peak": 2000,
       "dd": -6.483826653858504,
-      "last_hour": 1798682400,
+      "last_hour": 1798686000,
       "manualBlock": false,
-      "last_close": 1798675200,
-      "price": 0.04792,
-      "updated": 1798686000
+      "last_close": 1798689600,
+      "price": 0.0481,
+      "updated": 1798689600
     },
     "ZEC": {
       "cash": 0,
@@ -246,11 +246,11 @@
       "realized": 0,
       "peak": 2558.1191195675037,
       "dd": -11.6888359719027,
-      "last_hour": 1798682400,
+      "last_hour": 1798686000,
       "manualBlock": false,
-      "last_close": 1798675200,
-      "price": 994.8,
-      "updated": 1798686000
+      "last_close": 1798689600,
+      "price": 1001.5,
+      "updated": 1798689600
     }
   }
 }
