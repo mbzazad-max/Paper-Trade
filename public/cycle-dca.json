@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 00:11",
+ "generated": "2027-01-01 00:20",
  "start": 1795910400,
  "started": true,
  "journal_count": 0,
@@ -13,11 +13,11 @@
   "d20",
   "swing"
  ],
- "cash": 5000,
- "value": 90057.61,
- "equity": 95057.61,
- "pnl": -4942.39,
- "return_pct": -4.94,
+ "cash": 0,
+ "value": 95323.27,
+ "equity": 95323.27,
+ "pnl": -4676.73,
+ "return_pct": -4.68,
  "coins": [
   {
    "sym": "BTC",
@@ -763,15 +763,15 @@
    "sym": "GOLD",
    "market": "Gold (TVC:GOLD)",
    "tf": "1D",
-   "qty": 1.3653808,
-   "avg": 3661.982,
-   "cost": 5000,
-   "price": 3524.9,
-   "last_close": 1798588800,
-   "value": 4812.83,
-   "unrealized": -187.17,
+   "qty": 2.7620054,
+   "avg": 3620.5577,
+   "cost": 10000,
+   "price": 3576.48,
+   "last_close": 1798675200,
+   "value": 9878.26,
+   "unrealized": -121.74,
    "realized": 0,
-   "buys": 1,
+   "buys": 2,
    "sells": 0,
    "low": {
     "day": "2026-12-30",
@@ -795,14 +795,14 @@
     {
      "id": "rev",
      "label": "Key reversal: close above the low day's high",
-     "fired": null,
+     "fired": "2026-12-31",
      "level": 3572.8
     },
     {
      "id": "d10",
      "label": "Daily close above the 10D",
      "fired": null,
-     "level": 3614.38
+     "level": 3606.51
     },
     {
      "id": "swing",
@@ -814,11 +814,18 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 3674.12
+     "level": 3670.03
     }
    ],
-   "fired": 1,
-   "low_buys": [],
+   "fired": 2,
+   "low_buys": [
+    {
+     "n": 1,
+     "day": "2026-12-31",
+     "px": 3576.48,
+     "skipped": null
+    }
+   ],
    "episode": "GOLD|2026-12-30"
   },
   {
@@ -828,10 +835,10 @@
    "qty": 112.2129,
    "avg": 44.558158,
    "cost": 5000,
-   "price": 40.4586,
-   "last_close": 1798588800,
-   "value": 4539.98,
-   "unrealized": -460.02,
+   "price": 42.243,
+   "last_close": 1798675200,
+   "value": 4740.21,
+   "unrealized": -259.79,
    "realized": 0,
    "buys": 1,
    "sells": 0,
@@ -851,20 +858,20 @@
     {
      "id": "div10",
      "label": "Divergence, then a close above the 10D",
-     "fired": null,
+     "fired": "2026-12-31",
      "level": null
     },
     {
      "id": "rev",
      "label": "Key reversal: close above the low day's high",
-     "fired": null,
+     "fired": "2026-12-31",
      "level": 41.71
     },
     {
      "id": "d10",
      "label": "Daily close above the 10D",
-     "fired": null,
-     "level": 42.05
+     "fired": "2026-12-31",
+     "level": 42.04
     },
     {
      "id": "swing",
@@ -876,15 +883,36 @@
      "id": "d20",
      "label": "Daily close above the 20D",
      "fired": null,
-     "level": 43.31
+     "level": 43.2
     }
    ],
-   "fired": 1,
-   "low_buys": [],
+   "fired": 4,
+   "low_buys": [
+    {
+     "n": 1,
+     "day": "2026-12-31",
+     "px": 42.243,
+     "skipped": "cash $0 under $5000"
+    }
+   ],
    "episode": "SILVER|2026-12-30"
   }
  ],
  "trades": [
+  {
+   "kind": "buy",
+   "sym": "GOLD",
+   "n": 1,
+   "day": "2026-12-31",
+   "px": 3576.48,
+   "qty": 1.3966246,
+   "usd": 5000,
+   "low": "2026-12-30",
+   "signs": [
+    "div",
+    "rev"
+   ]
+  },
   {
    "kind": "buy",
    "sym": "XRP",
@@ -1167,6 +1195,24 @@
    ]
   }
  ],
- "skipped": [],
+ "skipped": [
+  {
+   "id": "SILVER|2026-12-30|1",
+   "sym": "SILVER",
+   "low": "2026-12-30",
+   "n": 1,
+   "day": "2026-12-31",
+   "signs": [
+    "div",
+    "div10",
+    "rev",
+    "d10"
+   ],
+   "px": 42.243,
+   "size": 5000,
+   "at": 1798762808,
+   "skipped": "cash $0 under $5000"
+  }
+ ],
  "source": "Signs: the BTC & ETH dashboard cycle engine (byte-identical copy) on Market-Data daily closes; gold and silver: the Metal Cycle page engine (byte-identical copy) on Market-Data TVC:GOLD / TVC:SILVER daily. Prices: Market-Data Binance <COIN>USDT 4H, gold/silver daily (last closed candle)."
 }

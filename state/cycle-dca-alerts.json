@@ -19,7 +19,9 @@
   "LINK|2026-12-14|2",
   "ARB|2026-12-15|2",
   "DOGE|2026-12-16|2",
-  "XRP|2026-12-16|2"
+  "XRP|2026-12-16|2",
+  "GOLD|2026-12-30|1",
+  "SILVER|2026-12-30|1"
  ],
  "log": [
   {
@@ -116,6 +118,16 @@
    "id": "XRP|2026-12-16|2",
    "at": "2026-12-26T01:10",
    "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/22"
+  },
+  {
+   "id": "GOLD|2026-12-30|1",
+   "at": "2027-01-01T00:21",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/24"
+  },
+  {
+   "id": "SILVER|2026-12-30|1",
+   "at": "2027-01-01T00:21",
+   "issue": "https://github.com/mbzazad-max/Paper-Trade/issues/25"
   }
  ],
  "seeded": "2026-11-28T09:35"
